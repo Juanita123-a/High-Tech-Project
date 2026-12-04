@@ -1,0 +1,48 @@
+ *{
+    background-color: antiquewhite;
+ }
+ body {
+            text-align: center;
+            width: 70%;
+            margin: auto;
+        }
+
+        main {
+            border: 1px solid black;
+
+        }
+
+        img { 
+            width: 100%;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        video {
+            width: 100%;
+        }
+        h2{
+            text-align: center;
+        }
+        #first{
+           background-color: red ;
+        }
+        #sec{
+            background-color: orange;
+        }
+        #third{
+            background-color: yellow;
+        }
+        #fourth{
+            background-color: green;
+        }
+        #fifth{
+            background-color: blue;
+        }

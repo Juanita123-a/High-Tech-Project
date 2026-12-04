@@ -1,0 +1,39 @@
+*{
+ font-family: cursive;   
+ color: red;
+ background-color: black;
+ margin: auto;
+ padding: 20px;
+ width: 70%
+ 
+
+
+}
+
+p.item{    
+    font-size: 40px;
+    font-family: Courier;
+    background-color: rgb(58, 42, 165);
+    margin: auto;
+    width: 60%;
+    font-weight: bold;
+    color: lightblue
+}
+p.third{
+    font-size: 40px;
+    background-color: #0a310f;
+    margin: auto;
+    width: 60%;
+    font-weight: bold;
+    color: rgb(103, 156, 106)
+}
+
+#Home{
+    font-size: 40px;
+    color: green
+}
+#Home:hover{
+    color: red;
+    font-size: 50px;
+    background-color: black;
+}

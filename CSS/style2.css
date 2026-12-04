@@ -1,0 +1,28 @@
+h2 {
+    color: rgb(173, 148, 255);
+}
+
+body {
+    background-color: rgb(23, 24, 38);
+}
+
+div.container-1 {
+    margin: 0%;
+    color: black;
+    text-align: center;
+    text-transform: capitalize;
+    background-color: rgb(48, 38, 183);
+    width: 100px;
+    height: 100px;
+    padding: auto;
+    border-width: 3px;
+    border-style: groove;
+    border-color: plum;
+    border-radius: 100px;
+}
+
+p {
+    margin: (2opx, 2opx);
+    border-right: 10px solid blue;
+    background-color: rgb(255, 255, 255);
+}
